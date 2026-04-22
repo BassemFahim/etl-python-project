@@ -1,0 +1,4 @@
+txn_id,customer_name,amount,txn_date
+1,Ali,100,2024-01-01
+2,Sara,200$,2024/02/01
+3,,300,01-MAR-2024
